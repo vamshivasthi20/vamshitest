@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberShield | Digital Safety & Defense</title>
+  <link rel="stylesheet" href="hel1.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🛡️ Cyber<span>Shield</span></div>
+    <nav>
+      <a href="#threats">Common Threats</a>
+      <a href="#checker">Password Checker</a>
+      <a href="#tips">Safety Checklist</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="status-badge">● SYSTEM STATUS: PROTECTED</div>
+      <h1>Stay One Step Ahead of <span>Cyber Threats</span></h1>
+      <p>Learn how to secure your personal data, spot phishing scams, and lock down your online accounts.</p>
+      <a href="#checker" class="btn-primary">Test Your Password Strength</a>
+    </section>
+
+    <!-- Threat Cards -->
+    <section id="threats" class="container">
+      <h2>Top Digital Threats</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>🎣 Phishing Attacks</h3>
+          <p>Fake emails and texts designed to trick you into revealing passwords or bank details. Always verify the sender address.</p>
+        </div>
+        <div class="card">
+          <h3>🔒 Weak Credentials</h3>
+          <p>Reusing the same password across sites lets hackers unlock multiple accounts from a single data breach.</p>
+        </div>
+        <div class="card">
+          <h3>🦠 Malware & Ransomware</h3>
+          <p>Harmful software hidden in suspicious downloads or links that can lock your files or spy on your activity.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Password Checker -->
+    <section id="checker" class="container checker-box">
+      <h2>Interactive Password Analyzer</h2>
+      <p>Type a sample password below to test its strength locally in your browser.</p>
+      <input type="password" id="passwordInput" placeholder="Enter a test password...">
+      <div class="meter-bg">
+        <div id="strengthBar" class="meter-fill"></div>
+      </div>
+      <p id="strengthText">Strength: Waiting for input...</p>
+    </section>
+
+    <!-- Safety Checklist -->
+    <section id="tips" class="container">
+      <h2>Essential Security Habits</h2>
+      <ul class="checklist">
+        <li><input type="checkbox"> Enable Two-Factor Authentication (2FA) on email and banking apps.</li>
+        <li><input type="checkbox"> Keep your browser, phone, and OS updated with the latest security patches.</li>
+        <li><input type="checkbox"> Avoid entering sensitive passwords while connected to public Wi-Fi.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>CyberShield Awareness Portal • Built for Digital Safety</p>
+  </footer>
+</body>
+</html>
+    
